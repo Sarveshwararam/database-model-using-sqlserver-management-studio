@@ -1,0 +1,38 @@
+Problem Statement
+
+A summer camp organization wants to analyze its participant demographics and camp attendance trends.
+They need a database system that can:
+
+Store participant information such as names, contact details, gender, and date of birth.
+
+Maintain camp details including titles, dates, capacity, and pricing.
+
+Track visit records showing which participant attended which camp and when.
+
+Using Microsoft SQL Server (SSMS), design and implement a relational data model and perform the following tasks:
+
+Tasks
+
+Database Modeling:
+Create the necessary tables (Participants, Camps, Visits) with appropriate keys and relationships.
+
+Data Generation:
+Populate the tables with realistic, synthetic data:
+
+5,000 participants with random names, gender, and date of birth.
+
+Multiple camp records with unique titles, schedules, and capacities.
+
+8,000 visit records randomly assigning participants to camps within the last three years.
+
+Analytical Queries:
+
+Identify the gender distribution by generation (Gen X, Millennials, Gen Z, Gen Alpha) using birth years.
+
+Retrieve the total number of visits made by a specific participant (e.g., “Lakshmi”) in the last three years.
+
+Display all records from each table for data verification.
+
+Goal
+
+To demonstrate proficiency in SQL database design, data generation with T-SQL, and analytical querying for business insights.
